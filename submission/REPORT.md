@@ -160,4 +160,4 @@ uv sync --locked
 .\.venv\Scripts\python.exe run.py submit-check
 ```
 
-Lượt kiểm hiện tại: **51 test qua, 3 test stretch bị loại khỏi lượt kiểm phần chính; điểm D công khai 70/70**. Các JSON và bốn hình do `run.py all` sinh; không chỉnh sửa tay. Mã được kiểm tra độc lập về chuỗi biến đổi, dấu timestamp, nội suy và lưới tìm kiếm. Phần stretch không thuộc bài làm này.
+Lượt kiểm phần chính: **51 test qua; điểm D công khai 70/70**. Các JSON và bốn hình core do `run.py all` sinh; không chỉnh sửa tay. Mã được kiểm tra độc lập về chuỗi biến đổi, dấu timestamp, nội suy và lưới tìm kiếm. Cả ba phần thêm ST1–ST3 cũng đã hoàn thành, có kết quả dữ liệu thật và mô phỏng trong [STRETCH.md](STRETCH.md). Lượt kiểm gộp phần chính, hồ sơ stretch và test bổ sung đạt **74/74 test**.
